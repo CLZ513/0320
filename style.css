@@ -1,0 +1,95 @@
+/* 基本重設 */
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: #eff308; /* 背景橘色 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 頂部文字 */
+.top-nav {
+    padding: 20px;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* 卡片主體 */
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* 圖片與內嵌文字 */
+.card-image {
+    position: relative;
+    height: 250px;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+.image-overlay h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* 內容區塊 */
+.card-content {
+    padding: 30px;
+}
+
+.info-group {
+    margin-bottom: 20px;
+}
+
+.info-group label {
+    display: block;
+    color: #f39c12; /* 橘黃色標題 */
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.info-group p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* 按鈕連結 */
+.actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn-link {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
